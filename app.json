@@ -4,26 +4,36 @@
     "slug": "BahiKhaata",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./favicon_io/android-chrome-512x512.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/splash-brand.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#1B4332"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "icon": "./favicon_io/apple-touch-icon.png"
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./favicon_io/android-chrome-512x512.png",
+        "backgroundColor": "#1B4332"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "softwareKeyboardLayoutMode": "resize",
+      "package": "com.sanjaychutiya.BahiKhaata",
+      "permissions": ["INTERNET"]
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./favicon_io/favicon-32x32.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "fe9c29e6-5a0c-4a96-878f-cac8a3b981ff"
+      }
+    },
+    "owner": "sanjaychutiya"
   }
 }
